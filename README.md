@@ -52,6 +52,26 @@ Character Forge can store custom library information in your browser, but browse
 
 Export your characters and library backups regularly.
 
+💻 Device Compatibility
+
+Character Forge is a standalone HTML application, not an Android-only app.
+
+- Android: Tested and working.
+- Windows: Expected to work in modern browsers.
+- macOS: Expected to work in modern browsers.
+- Linux: Expected to work in modern browsers.
+- Chromebook: Expected to work in Chrome.
+
+Desktop compatibility has not yet been tested.
+
+Using Character Forge on a Computer
+
+1. Download the HTML file from this repository.
+2. Open it in Chrome, Edge, Firefox, or another compatible browser.
+3. Start creating characters!
+
+The Forge runs offline after download. Browser storage behavior may vary, so regularly export backups of your characters and libraries.
+
 🔒 Privacy & Offline Use
 
 The Forge is a standalone HTML application. Character creation takes place locally in your browser, without requiring an external account or server.
